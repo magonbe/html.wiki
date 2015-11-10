@@ -2,3 +2,4 @@
 1. [CSS básico](https://github.com/magonbe/html_y_css/wiki/CSS-b%C3%A1sico)  
 1. [Añadir CSS a nuestros ficheros](https://github.com/magonbe/html_y_css/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)  
 1. [Selector de Clase](https://github.com/magonbe/html_y_css/wiki/Selector-de-clase)
+1. [Selector de identidad](https://github.com/magonbe/html_y_css/wiki/Selector-de-identidad)
