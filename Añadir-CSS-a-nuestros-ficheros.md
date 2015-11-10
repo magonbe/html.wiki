@@ -1,7 +1,7 @@
+
+
+## **1ª forma**
 ```html
-
-1ª forma
-
 NO debe usarse
 
 <!doctype html>
@@ -14,12 +14,12 @@ NO debe usarse
 Hola Mundo
 </body>
 </html>
+```
 
-
-2ª forma
+## **2ª forma**
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 
-
+```html
 <!doctype html>
 <html>
 
@@ -31,10 +31,10 @@ Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 Hola Mundo
 </body>
 </html>
-
-3ª forma
+```
+## **3ª forma**
 Uso correcto para incrustar CSS
-
+```html
 <!doctype html>
 <html>
 
