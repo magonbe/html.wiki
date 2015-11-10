@@ -1,6 +1,6 @@
 
 
-# **1ª forma**
+ ## 1ª forma
 NO debe usarse
 ```html
 
@@ -32,7 +32,7 @@ Hola Mundo
 </body>
 </html>
 ```
-###  **3ª forma**
+##   3ª forma
 Uso correcto para incrustar CSS
 ```html
 <!doctype html>
