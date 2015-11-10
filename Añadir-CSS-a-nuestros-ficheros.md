@@ -1,8 +1,8 @@
 
 
 ## **1ª forma**
-```html
 NO debe usarse
+```html
 
 <!doctype html>
 <html>
