@@ -19,7 +19,7 @@ En HTML 3.2 indica una cita y en HTML 5.0 el título de un trabajo.
 ## code 
 La etiqueta code se utiliza para representar bloques de código informático o de programación. Los navegadores lo suenen representar con fuente de ancho fijo.
 Ejemplo etiqueta html <code>
-
+```html
 <p> Esto es un ejemplo de código javascript: </p> 
 <code> 
 function holamundo() 
@@ -27,7 +27,7 @@ function holamundo()
 alert ("Hola mundo !"); 
 } 
 </code>
-
+```
 ## del
 La etiqueta del nos permite marcar un texto como borrado. Tiene el mismo texto visual que la etiqueta <s>.
 Ejemplo etiqueta de html <del>
