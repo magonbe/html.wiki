@@ -43,11 +43,13 @@ Ejemplo etiqueta html <dfn>
 
 
 <p>Ejemplo de uso de la etiqueta dfn: <br><dfn>HTML</dfn> hyper text markup language.</p>
+
 ## em
-La etiqueta <em> se usa para indicar énfasis.
-Los navegadores presentan el texto enfatizado generalmente en itálica.
-Utilice <em>HTML</em> para diseñar sus páginas Web.
-Utilice HTML para diseñar sus páginas Web
+
+La etiqueta em nos permite dar un énfasis, pero menor que la etiqueta strong. Esta etiqueta visiblemente sea muy parecida a la cursiva ya que muchos navegadores enfatizan el texto poniéndolo en cursiva.
+Ejemplo de la etiqueta html <em>
+
+<p>La palabra <em>menos enfatizada</em> con em.</p>
 
 ## i 
 La etiqueta i nos permite formatear el texto en cursiva.
@@ -61,13 +63,16 @@ La palabra "cursiva" se ve cursiva
 
 <ins>Texto subrayado</ins>
 Texto normal Texto subrayado
+
 ## kbd
+
 La etiqueta kbd para se utiliza para indicar un texto introducido por el teclado
 Ejemplo etiqueta html <kbd>
 
 Representa el texto introducido por teclado
 
 <p> Escriba <kbd> exit </kbd> para salir del programa </p>
+
 ## mark
 
 La etiqueta mark nos permite resaltar una o varias palabras dentro de un texto. Normalmente los navegadores colocan un fondo amarillo sobre este texto, aunque se podría cambiar con hojas de estilo. Se suele utilizar muchas veces al hacer una búsqueda de una palabra: La palabra que estamos buscando la resaltamos de esta forma en todo el documento.
