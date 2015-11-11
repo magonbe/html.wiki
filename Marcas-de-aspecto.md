@@ -5,11 +5,11 @@ La etiqueta b nos permite formatear el texto en negrita.
 Ejemplo etiqueta html b
 
 La palabra "negrita" se ve negrita.
-
+```html
 La palabra <b>negrita</b> con la etiqueta b.
-
+```
 ## cite 
-La etiqueta cite en XHTML representa una cita. En HTML5 va a representar el título de un trabajo.
+La etiqueta cite representa una cita. En HTML5 va a representar el título de un trabajo.
 Ejemplo etiqueta html <cite>
 
 En HTML 3.2 indica una cita y en HTML 5.0 el título de un trabajo.
