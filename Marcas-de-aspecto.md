@@ -46,13 +46,11 @@ La palabra "borrado" se ve subrayada.
 <p>La palabra <del>borrado</del> con la etiqueta del.</p>
 
 ## dfn
-La etiqueta dfn se utiliza para representar definiciones.
-Ejemplo etiqueta html <dfn>
 
-```html
-<p>Ejemplo de uso de la etiqueta dfn: <br><dfn>HTML</dfn> hyper text markup language.</p>`
-```
-<p>Ejemplo de uso de la etiqueta dfn: <br><dfn>HTML</dfn> hyper text markup language.</p>
+La etiqueta <dfn> se usa para definir un término o palabra determinada.
+
+<dfn>HTML</dfn> Lenguaje de Formato de Documentos para Hipertexto
+HTML Lenguaje de Formato de Documentos para Hipertexto
 
 ## em
 
@@ -128,11 +126,11 @@ La etiqueta sup nos permite crear superíndices.
 
 La etiqueta time sirve para indicar el contenido de fechas y/o horas. Puede ir acompañada o no de un atributo datetime. Esta etiqueta aunque aparentemente parezca que no pueda tener utilidad se puede utilizar para obtener información de forma externa de fechas y horas de nuestra web.
 Ejemplo etiqueta html5 <time>
-
+```html
 <p>La clase termina a las <time>14:10</time> de lunes a vierhes.</p>
 <p>Vuelve a casa en <time datetime="2013-12-25">Navidad</time>.</p>
 <p>El final empieza  <time datetime="2013-07-07T14:00-15:00">el domingo a las 2</time>.</p>
-
+```
 ## var
 
 La etiqueta var para representar una variable.
