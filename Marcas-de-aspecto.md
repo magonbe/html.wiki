@@ -1,20 +1,14 @@
 # Marcas de aspecto
 
 ## b 
-La etiqueta b nos permite formatear el texto en negrita.
-Ejemplo etiqueta html b
-```html
-La palabra "negrita" se ve negrita.
+La etiqueta <b> se usa para representar un texto con un estilo de fuente en negrita.
+Estilo de fuente normal - <b>Estilo de fuente en negrita</b> 
+Estilo de fuente normal - Estilo de fuente en negrita 
 
-La palabra <b>negrita</b> con la etiqueta b.
-```
 ## cite 
-La etiqueta cite representa una cita. En HTML5 va a representar el título de un trabajo.
-Ejemplo etiqueta html <cite>
-
-En HTML 3.2 indica una cita y en HTML 5.0 el título de un trabajo.
-
-<p> De acuerdo con la especificaciones  <cite>HTML5 de la W3C</cite> el uso de la etiqueta cite ha cambiado </p>
+La etiqueta <cite> contiene una cita o referencia a otro lugar.
+Para mayor información sobre el tema recurra al <cite>Diccionario de la lengua española</cite>. 
+Para mayor información sobre el tema recurra al Diccionario de la lengua española. 
 
 ## code 
 La etiqueta code se utiliza para representar bloques de código informático o de programación. Los navegadores lo suenen representar con fuente de ancho fijo.
@@ -68,9 +62,9 @@ La palabra "cursiva" se ve cursiva
 <p>La palabra <i>cursiva</i> con la etiqueta i.</p>
 
 ## ins
-
-<ins>Texto subrayado</ins>
-Texto normal Texto subrayado
+La etiqueta <ins> se utiliza para marcar secciones de un texto que han sido insertadas.
+Codigo"...de acuerdo a la ley <del>17481</del> <ins>17487</ins> del Código Penal" 
+"...de acuerdo a la ley 17481 17487 del Código Penal" 
 
 ## kbd
 
@@ -90,7 +84,7 @@ Ejemplo etiqueta html5 <mark>
 
 ## q
 
-<q>	Designa una cita corta
+La etiqueta <q> se utiliza para designar una cita de texto corta(en una línea).
 El principito dijo: <q lang="es-es">Pero nosotros, que comprendemos la vida, nos burlamos de los números.</q>
 El principito dijo: Pero nosotros, que comprendemos la vida, nos burlamos de los números.
 
@@ -125,7 +119,6 @@ La etiqueta sup nos permite crear superíndices.
 ## time
 
 La etiqueta time sirve para indicar el contenido de fechas y/o horas. Puede ir acompañada o no de un atributo datetime. Esta etiqueta aunque aparentemente parezca que no pueda tener utilidad se puede utilizar para obtener información de forma externa de fechas y horas de nuestra web.
-Ejemplo etiqueta html5 <time>
 ```html
 <p>La clase termina a las <time>14:10</time> de lunes a vierhes.</p>
 <p>Vuelve a casa en <time datetime="2013-12-25">Navidad</time>.</p>
@@ -133,8 +126,7 @@ Ejemplo etiqueta html5 <time>
 ```
 ## var
 
-La etiqueta var para representar una variable.
-Ejemplo etiqueta html <var>
+La etiqueta <var> nos indica que el contenido de la misma es una variable.
 
 Indicamos la palabra suma como variable
 
