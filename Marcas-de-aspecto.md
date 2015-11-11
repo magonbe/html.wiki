@@ -2,6 +2,7 @@
 
 ## b 
 La etiqueta <b> se usa para representar un texto con un estilo de fuente en negrita.
+
 Estilo de fuente normal - <b>Estilo de fuente en negrita</b> 
 Estilo de fuente normal - Estilo de fuente en negrita 
 
