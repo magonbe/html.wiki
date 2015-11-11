@@ -8,7 +8,9 @@ Estilo de fuente normal - Estilo de fuente en negrita
 
 ## cite 
 La etiqueta <cite> contiene una cita o referencia a otro lugar.
+```html
 Para mayor información sobre el tema recurra al <cite>Diccionario de la lengua española</cite>. 
+```
 Para mayor información sobre el tema recurra al Diccionario de la lengua española. 
 
 ## code 
