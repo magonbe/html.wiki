@@ -3,9 +3,9 @@
 ## b 
 La etiqueta b nos permite formatear el texto en negrita.
 Ejemplo etiqueta html b
-
-La palabra "negrita" se ve negrita.
 ```html
+La palabra "negrita" se ve negrita.
+
 La palabra <b>negrita</b> con la etiqueta b.
 ```
 ## cite 
