@@ -28,6 +28,14 @@ alert ("Hola mundo !");
 } 
 </code>
 ```
+<p> Esto es un ejemplo de código javascript: </p> 
+<code> 
+function holamundo() 
+{ 
+alert ("Hola mundo !"); 
+} 
+</code>
+
 ## del
 La etiqueta del nos permite marcar un texto como borrado. Tiene el mismo texto visual que la etiqueta <s>.
 Ejemplo etiqueta de html <del>
