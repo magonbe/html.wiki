@@ -49,7 +49,9 @@ La palabra "borrado" se ve subrayada.
 La etiqueta dfn se utiliza para representar definiciones.
 Ejemplo etiqueta html <dfn>
 
-
+```html
+<p>Ejemplo de uso de la etiqueta dfn: <br><dfn>HTML</dfn> hyper text markup language.</p>`
+```
 <p>Ejemplo de uso de la etiqueta dfn: <br><dfn>HTML</dfn> hyper text markup language.</p>
 
 ## em
