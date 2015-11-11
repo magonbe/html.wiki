@@ -1,5 +1,5 @@
 # Marcas de aspecto
-```html
+
 ## b 
 La etiqueta b nos permite formatear el texto en negrita.
 Ejemplo etiqueta html b
@@ -139,4 +139,3 @@ Indicamos la palabra suma como variable
 ?
 1
 <p> En la variable <var> suma </var> se guarda la suma dos números </p>
-```
