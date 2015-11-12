@@ -6,3 +6,4 @@ enlace más información: [Fuentes](http://librosweb.es/referencia/css/font-fami
 ![](http://almacenplantillasweb.es/wp-content/uploads/2013/06/web-safe-color-chart.jpg)
 
 enlace más información: [Colores](http://www.virtualnauta.com/codigo-de-colores)
+http://www.virtualnauta.com/tabla-de-colores
