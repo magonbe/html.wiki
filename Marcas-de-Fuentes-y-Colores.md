@@ -1,10 +1,5 @@
 ## 1. Fuentes
-### Valor genérico	        Fuentes con aspecto similar
-serif                	Times New Roman, Times, Garamond, Georgia, Cambria
-sans-serif         	Arial, Helvetica, Verdana, Trebuchet, Tahoma, Futura
-cursive	                Comic Sans
-fantasy	                Comic Sans, Impact
-monospace	        Courier New, Monaco, Consolas
+![](http://www.elwebmaster.com/wp-content/uploads/2009/04/serif.jpg)
 [Fuentes](http://librosweb.es/referencia/css/font-family.html)
 ## 1. Colores
 [Colores](http://www.virtualnauta.com/codigo-de-colores)
