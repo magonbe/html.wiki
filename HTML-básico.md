@@ -1,6 +1,6 @@
 #Inicio
 * [títulos](https://github.com/magonbe/html/wiki/HTML-b%C3%A1sico#t%C3%ADtulos)
-* [párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
+* [párrafos](https://github.com/magonbe/html/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
 
 #Títulos
 
