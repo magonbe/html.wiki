@@ -1,4 +1,4 @@
-		```html
+```html
                <h3>TABLAS</h3>
 		
 		<!--este es un ejemplo de como hacemos las tablas-->
@@ -38,4 +38,4 @@
 				</td>
 			</tr>
 			</table>
-                  ```
+ ```
