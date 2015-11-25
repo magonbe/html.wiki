@@ -1,1 +1,1 @@
-![g](http://grabilla.com/05b19-cd12d517-82a8-45b8-9077-862944c987c2.png)
+![](http://grabilla.com/05b19-908515cf-316c-49ac-a973-9d590f63d4e5.png)
